@@ -19,7 +19,7 @@
 	url = https://github.com/chedgala/opportunistic
 [submodule "ald"]
 	path = ald
-	url = https://github.com/cran/ald
+	url = https://github.com/chedgala/ald
 [submodule "endtoend"]
 	path = endtoend
 	url = https://github.com/cran/endtoend
@@ -28,10 +28,10 @@
 	url = https://github.com/cran/hopbyhop
 [submodule "lqr"]
 	path = lqr
-	url = https://github.com/cran/lqr
+	url = https://github.com/chedgala/lqr
 [submodule "qrLMM"]
 	path = qrLMM
 	url = https://github.com/cran/qrLMM
 [submodule "qrNLMM"]
 	path = qrNLMM
-	url = https://github.com/cran/qrNLMM
+	url = https://github.com/chedgala/qrnlmm
